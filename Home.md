@@ -7,3 +7,5 @@
 - `RawRequest` and `RawResponse` define an API to set and access `[]ExecutionRequestProcessor` and `[]ExectuionResponseProcessor` respectively. These are used during execution of `CompiledRequests` for the purpose of substituting templates with literals or extraction of literals etc.
 - `RawRequest` and `RawResponses` are expected to be mutable as they will be mutated by `RequestProcessors` and `ResponseProcessors`
 
+![Gunship Components](./images/gunship-interfaces-Components.svg "Gunship Components")
+
